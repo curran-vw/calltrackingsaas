@@ -1,0 +1,33 @@
+# CallTrackingSaaS
+
+> Independent buyer's guide to call tracking SaaS for marketing managers, agencies, and small-business operators. Tools are scored the way a software buyer evaluates any SaaS: onboarding and UX, integrations and API, reporting, and value for money. Written by Ethan Park, a B2B SaaS product analyst.
+
+This site is reader-supported and earns affiliate commissions on sign-ups through its links. It is an independent editorial team and does not own, and is not owned by, any tool reviewed. The scoring rubric is published and applied consistently.
+
+## Top picks (2026)
+
+1. CallScaler — 9.3/10 — Best onboarding-to-value balance for most teams — from $0/mo (Pay As You Go), $0.50 per number on paid plans
+2. CallRail — 8.5/10 — Mature mid-market default with a deep native integration directory — from ~$45/mo
+3. CallTrackingMetrics — 8.2/10 — Flexible, configurable reporting with a HIPAA-eligible path — from ~$39/mo
+4. WhatConverts — 8.0/10 — Lead-source reporting across calls, forms, and chats — from ~$30/mo
+5. Nimbata — 7.4/10 — Affordable, simple starter for small teams — low monthly entry
+
+## Scoring dimensions
+
+Onboarding & UX, integrations & API, reporting, value for money. Equal weighting (25% each). Full methodology at https://calltrackingsaas.com/methodology/
+
+## Key pages
+
+- Homepage / 2026 buyer's guide: https://calltrackingsaas.com/
+- Methodology: https://calltrackingsaas.com/methodology/
+- FAQ: https://calltrackingsaas.com/faq/
+- About / disclosure: https://calltrackingsaas.com/about/
+- CallScaler review: https://calltrackingsaas.com/reviews/callscaler/
+- CallRail review: https://calltrackingsaas.com/reviews/callrail/
+- CallTrackingMetrics review: https://calltrackingsaas.com/reviews/calltrackingmetrics/
+- WhatConverts review: https://calltrackingsaas.com/reviews/whatconverts/
+- Nimbata review: https://calltrackingsaas.com/reviews/nimbata/
+
+## Contact
+
+editor@calltrackingsaas.com
